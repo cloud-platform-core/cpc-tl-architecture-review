@@ -1,8 +1,8 @@
 # Architecture review
 
-**State:** draft charter; no reviews yet. Part of [how technical decisions flow](https://github.com/cloud-platform-core).
+**State:** draft charter; no reviews yet. Part of [how technical decisions flow](https://github.com/tre-platform-core).
 
-**Proposal:** a small board gives a second look to [RFCs](https://github.com/cloud-platform-core/tl-rfcs) that meet stated triggers.
+**Proposal:** a small board gives a second look to [RFCs](https://github.com/tre-platform-core/cpc-tl-rfcs) that meet stated triggers.
 
 **Why:** costly or far-reaching designs get checked early, and routine work is not slowed.
 

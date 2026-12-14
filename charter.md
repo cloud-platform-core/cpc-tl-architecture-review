@@ -4,7 +4,7 @@
 
 ## Purpose
 
-Check selected designs against the [guidelines](https://github.com/cloud-platform-core/tl-guidelines) and external obligations before they become costly to change.
+Check selected designs against the [guidelines](https://github.com/tre-platform-core/cpc-tl-guidelines) and external obligations before they become costly to change.
 
 ## What comes to review
 
